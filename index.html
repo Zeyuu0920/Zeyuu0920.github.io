@@ -26,7 +26,7 @@
     * { box-sizing: border-box; }
 
     body {
-      max-width: 1248px;
+      max-width: 948px;
       margin: 48px auto 32px;
       padding: 0 24px;
       font-family: 'Lato', Verdana, Helvetica, sans-serif;
@@ -58,8 +58,6 @@
     a:focus-visible { outline: 2px solid #1264a3; outline-offset: 4px; }
 
     .header {
-      max-width: 900px;
-      margin: 0 auto;
       display: grid;
       grid-template-columns: minmax(0, 1fr) 300px;
       align-items: center;
@@ -88,9 +86,9 @@
 
     .publication {
       display: grid;
-      grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+      grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
       align-items: center;
-      gap: 40px;
+      gap: 28px;
       margin-bottom: 44px;
     }
 
@@ -121,19 +119,12 @@
     }
 
     .visitor-stats {
-      max-width: 900px;
-      margin-right: auto;
-      margin-left: auto;
       display: flex;
       flex-wrap: wrap;
       gap: 6px 18px;
       margin-top: 16px;
       color: #777;
       font-size: 12px;
-    }
-
-    @media (max-width: 1000px) {
-      .publication { grid-template-columns: minmax(0, 38%) minmax(0, 1fr); gap: 28px; }
     }
 
     @media (max-width: 800px) {
